@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://u888.agr.br/sitemap.xml
+Sitemap: https://u888jogos.com/sitemap.xml
